@@ -136,7 +136,7 @@ export default function HomePage() {
 
       {/* Footer */}
       <footer className="relative z-10 text-center py-8 text-xs text-zinc-700 border-t border-white/5">
-        CineScope · Powered by OMDB & Claude AI
+        CineScope · Powered by OMDB &  OpenAI
       </footer>
     </main>
   );
