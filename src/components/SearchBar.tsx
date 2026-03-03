@@ -66,7 +66,7 @@ export function SearchBar({
           <button
             type="button"
             onClick={handleClear}
-            className="absolute right-30 text-zinc-500 hover:text-zinc-300 transition-colors"
+            className="absolute right-35 text-zinc-500 hover:text-zinc-300 transition-colors"
             aria-label="Clear search"
           >
             <X size={16} />
