@@ -49,7 +49,7 @@ brew-frontend/
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/yashu-tandon/brew-frontend.git
+git clone https://github.com/yashutandon/brew-frontend.git
 cd brew-frontend
 npm install
 ```
